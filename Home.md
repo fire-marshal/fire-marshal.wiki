@@ -16,3 +16,6 @@
 
 ## React Native
 - https://github.com/react-community/react-native-maps
+
+## Redux
+- https://github.com/redux-utilities/redux-actions

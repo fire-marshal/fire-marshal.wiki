@@ -8,3 +8,8 @@
 
 ### Close data, but maybe we can use them
 - smoke (https://www.purpleair.com)
+
+
+## Front end 
+### Interesting Components
+- [ ] [React Native Activity Feed](https://github.com/GetStream/react-native-activity-feed)

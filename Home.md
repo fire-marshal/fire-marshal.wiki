@@ -21,4 +21,4 @@
 - https://github.com/redux-utilities/redux-actions
 
 ### Run and Deploy
-- https://www.npmjs.com/package/react-scripts
+- https://www.npmjs.com/package/react-scripts usage https://github.com/reduxjs/redux/tree/master/examples/real-world

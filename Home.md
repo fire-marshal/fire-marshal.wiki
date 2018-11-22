@@ -14,8 +14,11 @@
 ### Interesting Components
 - [ ] [React Native Activity Feed](https://github.com/GetStream/react-native-activity-feed)
 
-## React Native
+### React Native
 - https://github.com/react-community/react-native-maps
 
-## Redux
+### Redux
 - https://github.com/redux-utilities/redux-actions
+
+### Run and Deploy
+- https://www.npmjs.com/package/react-scripts

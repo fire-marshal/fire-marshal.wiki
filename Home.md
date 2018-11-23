@@ -18,7 +18,16 @@
 - https://github.com/react-community/react-native-maps
 
 ### Redux
+- [React/Redux Links](https://github.com/markerikson/react-redux-links)
+#### TODO
 - https://github.com/redux-utilities/redux-actions
+- best practices [Redux Patterns and Anti-Patterns](https://tech.affirm.com/redux-patterns-and-anti-patterns-7d80ef3d53bc), [A Simple Naming Convention for Action Creators in Redux.js](https://decembersoft.com/posts/a-simple-naming-convention-for-action-creators-in-redux-js/)
+- at scale https://redux.js.org/advanced/nextsteps#scalability
+#### DONE
+- _nothing_
+
+### Format
+- [Prettier is an opinionated code formatter.](https://github.com/prettier/prettier)
 
 ### Run and Deploy
 - https://www.npmjs.com/package/react-scripts usage https://github.com/reduxjs/redux/tree/master/examples/real-world

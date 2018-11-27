@@ -28,6 +28,10 @@
 #### DONE
 - [redux-actions](https://github.com/redux-utilities/redux-actions) - won't use it here
 
+#### working with State
+- [normalizr](https://github.com/paularmstrong/normalizr)
+- [redux-orm](https://github.com/tommikaikkonen/redux-orm)
+
 ### Format
 - [Prettier is an opinionated code formatter.](https://github.com/prettier/prettier)
 

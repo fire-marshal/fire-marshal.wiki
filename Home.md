@@ -24,6 +24,7 @@
 - best practices [Redux Patterns and Anti-Patterns](https://tech.affirm.com/redux-patterns-and-anti-patterns-7d80ef3d53bc), [A Simple Naming Convention for Action Creators in Redux.js](https://decembersoft.com/posts/a-simple-naming-convention-for-action-creators-in-redux-js/)
 - at scale https://redux.js.org/advanced/nextsteps#scalability
 - persist state between sessions [redux-persist](https://github.com/rt2zz/redux-persist)
+- [redux-logic](https://github.com/jeffbski/redux-logic) for working with business logic
 
 #### DONE
 - [redux-actions](https://github.com/redux-utilities/redux-actions) - won't use it here

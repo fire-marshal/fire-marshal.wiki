@@ -9,6 +9,9 @@
 ### Close data, but maybe we can use them
 - smoke (https://www.purpleair.com)
 
+## Logging
+### Front end (Redux)
+- [redux-diff-logger](https://github.com/evgenyrodionov/redux-diff-logger) - it seems unstable yet and abundant.
 
 ## Front end 
 ### Interesting Components

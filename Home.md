@@ -29,6 +29,7 @@
 
 #### Performance
 - [react-virtualized](https://github.com/bvaughn/react-virtualized) React components for efficiently rendering large lists and tabular data
+- [react-window](https://github.com/bvaughn/react-window) - light version of react-virtualized from the same author
 
 #### TODO
 - [redux-saga](https://redux-saga.js.org/)

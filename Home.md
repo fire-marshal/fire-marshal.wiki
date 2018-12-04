@@ -18,11 +18,11 @@
 - [redux-diff-logger](https://github.com/evgenyrodionov/redux-diff-logger) - it seems unstable yet and abundant.
 
 ## Front end 
-### Interesting Components
-- [ ] [React Native Activity Feed](https://github.com/GetStream/react-native-activity-feed)
-
 ### React Native
 - https://github.com/react-community/react-native-maps
+- https://github.com/bamlab/react-native-image-resizer _Resize local images with React Native
+_
+- [ ] [React Native Activity Feed](https://github.com/GetStream/react-native-activity-feed)
 
 ### Redux
 - [React/Redux Links](https://github.com/markerikson/react-redux-links)

@@ -51,3 +51,6 @@ _
 
 ### Run and Deploy
 - https://www.npmjs.com/package/react-scripts usage https://github.com/reduxjs/redux/tree/master/examples/real-world
+
+## UX
+- [goodui](https://goodui.org/#8) - good and ugly UI solutions

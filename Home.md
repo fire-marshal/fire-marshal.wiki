@@ -1,7 +1,8 @@
 # Fire Marshal
 
 ## Apps For inspiration
-- [windy.com](https://www.windy.com/)
+- [airbnb.com](http://airbnb.com/)
+- [windy.com](https://www.windy.com/) - uses leaflet.js + layer for particles and overlay layer with canvas
 
 ## Data source
 

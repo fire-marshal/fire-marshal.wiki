@@ -19,6 +19,8 @@
 - [redux-segment](https://github.com/rangle/redux-segment) _Segment.io analytics integration for redux._
 
 ## Front end 
+- [leaflet map](leaflet-map)
+
 ### React Native
 - https://github.com/react-community/react-native-maps
 - https://github.com/bamlab/react-native-image-resizer _Resize local images with React Native

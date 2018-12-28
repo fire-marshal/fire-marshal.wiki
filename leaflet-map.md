@@ -2,6 +2,7 @@
 - Icons
   - [flaticon](https://www.flaticon.com/)
   - [map icons](http://map-icons.com/)
+  - [mapicons / mapsmarker](https://mapicons.mapsmarker.com/)
 
 # Layers:
 

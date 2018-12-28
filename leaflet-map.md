@@ -1,6 +1,7 @@
 # Arts
 - Icons
   - [flaticon](https://www.flaticon.com/)
+  - [map icons](http://map-icons.com/)
 
 # Layers:
 

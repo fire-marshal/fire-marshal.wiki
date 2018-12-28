@@ -1,5 +1,8 @@
 # Fire Marshal
 
+## Apps For inspiration
+- [windy.com](https://www.windy.com/)
+
 ## Data source
 
 ### Open data

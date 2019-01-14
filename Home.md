@@ -61,6 +61,9 @@ _
 ### New features which I'd like to try
 - [ ] Background Fetch, [HTTP203 video about it](https://www.youtube.com/watch?v=cElAoxhQz6w) - _fetch big files even when browser is closed_
 
+### Possible CSS improvements
+- [ ] [split css by media query](https://webpack.js.org/plugins/mini-css-extract-plugin/#media-query-plugin)
+
 
 ## UX
 - [goodui](https://goodui.org/#8) - good and ugly UI solutions

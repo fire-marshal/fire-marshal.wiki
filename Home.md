@@ -64,6 +64,9 @@ _
 ### Possible CSS improvements
 - [ ] [split css by media query](https://webpack.js.org/plugins/mini-css-extract-plugin/#media-query-plugin)
 
+## GIS (GEO)
+- searching by location
+  - [ ] [S2 Geometry Library by Google](http://s2geometry.io/)
 
 ## UX
 - [goodui](https://goodui.org/#8) - good and ugly UI solutions

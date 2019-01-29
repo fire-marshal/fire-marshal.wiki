@@ -8,8 +8,15 @@
      - [api](https://firms.modaps.eosdis.nasa.gov/web-services/)
      - [email subscribe to updates](https://firms.modaps.eosdis.nasa.gov/alerts/)
      - [archive](https://firms.modaps.eosdis.nasa.gov/download/) (usually with a 2-3 month lag)
-       - **MODIS Collection 6**: Temporal Coverage: `11 November 2000` - present
        - **VIIRS 375m**: Temporal Coverage: `20 January 2012` - present
+  - data:
+    - **MODIS Collection 6**
+      - from `11 November 2000`
+      - 1km pixel - flagged as containing one or more fires
+    - **VIIRS 375m** [more](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/viirs-i-band-active-fire-data)
+      - from: `20 January 2012`
+      - 375 m
+      
 - ? smoke NASA images
 
 ## Other

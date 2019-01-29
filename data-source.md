@@ -10,7 +10,7 @@
      - [archive](https://firms.modaps.eosdis.nasa.gov/download/) (usually with a 2-3 month lag)
        - **VIIRS 375m**: Temporal Coverage: `20 January 2012` - present
   - data:
-    - **MODIS Collection 6** [more](http://modis-fire.umd.edu/af.html)
+    - **MODIS Collection 6** [more](http://modis-fire.umd.edu/af.html) [or](https://earthdata.nasa.gov/what-is-new-collection-6-modis-active-fire-data)
       - from `11 November 2000`
       - 1km pixel - flagged as containing one or more fires
     - **VIIRS 375m** [more](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/viirs-i-band-active-fire-data)

@@ -1,6 +1,7 @@
 # Open data
 ## NASA
 - [Fire Information for Resource Management System (FIRMS)](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms)
+  - freq: `3 hours`
 - ? smoke NASA images
 
 ## Other

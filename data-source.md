@@ -16,6 +16,7 @@
     - **VIIRS 375m** [more](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/viirs-i-band-active-fire-data)
       - from: `20 January 2012`
       - 375 m
+      - problems: [night time fire could be false positive](https://landweb.modaps.eosdis.nasa.gov/cgi-bin/NPP_QA/displayCase.cgi?esdt=NPP_AF&caseNum=PM_NPP_VAFIP_18215&caseLocation=cases_data)
       
 - ? smoke NASA images
 

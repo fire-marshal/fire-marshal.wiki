@@ -8,7 +8,6 @@
      - [api](https://firms.modaps.eosdis.nasa.gov/web-services/)
      - [email subscribe to updates](https://firms.modaps.eosdis.nasa.gov/alerts/)
      - [archive](https://firms.modaps.eosdis.nasa.gov/download/) (usually with a 2-3 month lag)
-       - **VIIRS 375m**: Temporal Coverage: `20 January 2012` - present
   - data:
     - **MODIS Collection 6** [TODO: more](http://modis-fire.umd.edu/af.html) [TODO: or](https://earthdata.nasa.gov/what-is-new-collection-6-modis-active-fire-data)
       - from `11 November 2000`

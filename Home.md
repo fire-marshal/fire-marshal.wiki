@@ -5,13 +5,7 @@
 - [windy.com](https://www.windy.com/) - uses leaflet.js + layer for particles and overlay layer with canvas
 
 ## Data source
-
-### Open data
-- fire (NASA images, user's data)
-- smoke (NASA images
-
-### Close data, but maybe we can use them
-- smoke (https://www.purpleair.com)
+[data source](data-source)
 
 ## Logging
 ### Front end (Redux)

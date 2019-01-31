@@ -17,7 +17,11 @@
     - **VIIRS 375m** [TODO: more](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/viirs-i-band-active-fire-data)
       - from: `20 January 2012`
       - 375 m
-      - problems: [TODO: night time fire could be false positive](https://landweb.modaps.eosdis.nasa.gov/cgi-bin/NPP_QA/displayCase.cgi?esdt=NPP_AF&caseNum=PM_NPP_VAFIP_18215&caseLocation=cases_data)
+    - known problems: 
+      - [TODO: night time fire could be false positive](https://landweb.modaps.eosdis.nasa.gov/cgi-bin/NPP_QA/displayCase.cgi?esdt=NPP_AF&caseNum=PM_NPP_VAFIP_18215&caseLocation=cases_data)
+      - error in the reported fire location
+      > Most of the time, the additional error introduced in the reported Fire location is small (< 100 m), but in some situations this position error may be large (several kilometers). In particular, the larger errors may occur after spacecraft maneuvers and during space weather events. The NRT Fire location accuracy is also degraded for MODIS/Terra and VIIRS/Suomi-NPP after spacecraft maneuvers, but the time period is typically shorter (< 2 hours for MODIS/Terra and VIIRS/Suomi-NPP vs. up to 12 hours for MODIS/Aqua). 
+    
       
 - ? smoke NASA images
 

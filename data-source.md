@@ -11,6 +11,7 @@
      - [Automating NRT Downloads](https://nrt4.modaps.eosdis.nasa.gov/help/downloads)
   - data:
     - [active fire data (download)](https://earthdata.nasa.gov/earth-observation-data/near-real-time/firms/active-fire-data)
+    - TODO: where to get Standard quality fire data? They have better quality - are not realtime but we can use them to train the model.
     - **MODIS Collection 6** [TODO: more](http://modis-fire.umd.edu/af.html) [TODO: or](https://earthdata.nasa.gov/what-is-new-collection-6-modis-active-fire-data)
       - from `11 November 2000`
       - 1km pixel - flagged as containing one or more fires

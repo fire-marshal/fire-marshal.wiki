@@ -3,6 +3,7 @@
 ## Apps For inspiration
 - [airbnb.com](http://airbnb.com/)
 - [windy.com](https://www.windy.com/) - uses leaflet.js + layer for particles and overlay layer with canvas
+- [kaggle-talkingdata-visualization](https://github.com/adilmoujahid/kaggle-talkingdata-visualization)
 
 ## Data source
 [data source](data-source)

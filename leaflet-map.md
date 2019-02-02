@@ -9,3 +9,6 @@
 - [particles](https://bitbucket.csiro.au/projects/ONACI/repos/leaflet-particles/browse) it was used in windy.com to show wind particles
 - canvas
   - [Leaflet Canvas Overlay](http://bl.ocks.org/Sumbera/11114288)
+
+## Interesting
+- [leaflet-side-by-side](https://github.com/digidem/leaflet-side-by-side) _A Leaflet control to add a split screen to compare two map overlays_

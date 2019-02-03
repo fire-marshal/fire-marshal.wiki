@@ -17,3 +17,4 @@
 - [Leaflet.loading](https://github.com/ebrelsford/Leaflet.loading) - not sure about visualization - spinner near scale buttons, but it could make sense to show spinner or some information that tile is loading right in place of tile
 - [Leaflet.EdgeBuffer](https://github.com/TolonUK/Leaflet.EdgeBuffer) pre-loading tiles outside the current viewport
 - [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) we may need it for mobile offline surfing
+- [windy plugin](https://github.com/windycom/API) for inspiration

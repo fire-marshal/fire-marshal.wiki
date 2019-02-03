@@ -31,3 +31,6 @@
 
 # Close data, but maybe we can use them
 - smoke (https://www.purpleair.com)
+
+# Features
+- [NDVI (Normalized difference vegetation index)](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index)

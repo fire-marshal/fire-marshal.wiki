@@ -16,3 +16,4 @@
 - [Leaflet.TileLayer.ColorFilter](https://github.com/xtk93x/Leaflet.TileLayer.ColorFilter) - color transformation for map (for example we can use for night mode - to reduce brightness
 - [Leaflet.loading](https://github.com/ebrelsford/Leaflet.loading) - not sure about visualization - spinner near scale buttons, but it could make sense to show spinner or some information that tile is loading right in place of tile
 - [Leaflet.EdgeBuffer](https://github.com/TolonUK/Leaflet.EdgeBuffer) pre-loading tiles outside the current viewport
+- [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) we may need it for mobile offline surfing

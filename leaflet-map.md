@@ -18,3 +18,4 @@
 - [Leaflet.EdgeBuffer](https://github.com/TolonUK/Leaflet.EdgeBuffer) pre-loading tiles outside the current viewport
 - [leaflet-offline](https://github.com/robertomlsoares/leaflet-offline) we may need it for mobile offline surfing
 - [windy plugin](https://github.com/windycom/API) for inspiration
+- [Leaflet.awesome-markers](https://github.com/lvoogdt/Leaflet.awesome-markers) very popular markers used Awesome icons

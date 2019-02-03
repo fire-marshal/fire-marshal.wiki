@@ -13,3 +13,4 @@
 ## Interesting
 - [leaflet-side-by-side](https://github.com/digidem/leaflet-side-by-side) _A Leaflet control to add a split screen to compare two map overlays_
 - [Leaflet.TileLayer.GL](https://gitlab.com/IvanSanchez/Leaflet.TileLayer.GL) WebGL Effects on layer, interactive shader editor
+- [Leaflet.TileLayer.ColorFilter](https://github.com/xtk93x/Leaflet.TileLayer.ColorFilter) - color transformation for map (for example we can use for night mode - to reduce brightness

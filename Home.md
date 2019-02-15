@@ -17,6 +17,10 @@
 - [redux-diff-logger](https://github.com/evgenyrodionov/redux-diff-logger) - it seems unstable yet and abundant.
 - [redux-segment](https://github.com/rangle/redux-segment) _Segment.io analytics integration for redux._
 
+### Metrics dashboard and integrations
+- [appmetrics](https://github.com/RuntimeTools/appmetrics) Node Application Metrics provides a foundational infrastructure for collecting resource and performance monitoring data for Node.js-based applications.
+- grafana + https://www.sitespeed.io/
+
 ## Front end 
 - [leaflet map](leaflet-map)
 
